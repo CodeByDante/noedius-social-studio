@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T10:24:25.620886Z",
+  "updatedAt": "2026-11-28T18:56:33.125885Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Rudeus y Zanoba querían hacer una muñeca… ¡y terminaron inventando los condones!",
-      "url": "https://www.youtube.com/watch?v=VhNyKpUxZOs",
-      "publishedAt": "2026-11-27T19:36:28+00:00",
+      "title": "Orsted ahorrando maná mientras Rudeus lo desperdicia fabricando figuras 😂",
+      "url": "https://www.youtube.com/watch?v=QChRhhXUsKI",
+      "publishedAt": "2026-11-28T15:25:38+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-11-28T10:24:19.198428Z",
-      "obtainedAt": "2026-11-28T10:24:19.678980Z"
+      "checkedAt": "2026-11-28T18:56:24.118590Z",
+      "obtainedAt": "2026-11-28T18:56:24.446848Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-11-28T10:24:19.198737Z"
+      "checkedAt": "2026-11-28T18:56:24.119146Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "Rudeus y Zanoba querían hacer una muñeca… ¡y terminaron inventando lo...",
-      "url": "https://www.tiktok.com/@noediusx/video/7712937523986615574",
-      "publishedAt": "2026-11-27T19:36:54Z",
+      "title": "Orsted ahorrando maná mientras Rudeus lo desperdicia fabricando figur...",
+      "url": "https://www.tiktok.com/@noediusx/video/7713243911430442262",
+      "publishedAt": "2026-11-28T15:25:50Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-11-28T10:24:19.199023Z",
-      "obtainedAt": "2026-11-28T10:24:21.612622Z"
+      "checkedAt": "2026-11-28T18:56:24.119574Z",
+      "obtainedAt": "2026-11-28T18:56:25.677733Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-11-28T10:24:19.199393Z"
+      "checkedAt": "2026-11-28T18:56:24.120101Z"
     }
   }
 }
