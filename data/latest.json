@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:17:02.056088Z",
+  "updatedAt": "2026-11-30T21:29:27.170169Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Así reaccionó Sara al descubrir que Rudeus tenía tres esposas | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=wtzE6oqjTXA",
-      "publishedAt": "2026-11-29T01:03:41+00:00",
+      "title": "¿Cómo fueron los únicos encuentros cara a cara entre Orsted y Perugius?",
+      "url": "https://www.youtube.com/watch?v=aLk6K6ZuiSw",
+      "publishedAt": "2026-11-30T20:04:05+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-11-30T08:16:55.950915Z",
-      "obtainedAt": "2026-11-30T08:16:56.353783Z"
+      "checkedAt": "2026-11-30T21:29:20.075650Z",
+      "obtainedAt": "2026-11-30T21:29:20.890425Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-11-30T08:16:55.953852Z"
+      "checkedAt": "2026-11-30T21:29:20.075996Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "Así reaccionó Sara al descubrir que Rudeus tenía tres esposas | Musho...",
-      "url": "https://www.tiktok.com/@noediusx/video/7713393293085642006",
-      "publishedAt": "2026-11-29T01:05:42Z",
+      "title": "¿Cómo fueron los únicos encuentros cara a cara entre Orsted y Perugiu...",
+      "url": "https://www.tiktok.com/@noediusx/video/7714057772874190102",
+      "publishedAt": "2026-11-30T20:04:02Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-11-30T08:16:55.954139Z",
-      "obtainedAt": "2026-11-30T08:16:57.766292Z"
+      "checkedAt": "2026-11-30T21:29:20.076207Z",
+      "obtainedAt": "2026-11-30T21:29:21.744830Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-11-30T08:16:55.954556Z"
+      "checkedAt": "2026-11-30T21:29:20.076895Z"
     }
   }
 }
