@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T21:29:27.170169Z",
+  "updatedAt": "2026-12-01T10:54:32.535573Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
@@ -11,8 +11,8 @@
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-11-30T21:29:20.075650Z",
-      "obtainedAt": "2026-11-30T21:29:20.890425Z"
+      "checkedAt": "2026-12-01T10:54:23.823190Z",
+      "obtainedAt": "2026-12-01T10:54:24.259940Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-11-30T21:29:20.075996Z"
+      "checkedAt": "2026-12-01T10:54:23.823692Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-11-30T21:29:20.076207Z",
-      "obtainedAt": "2026-11-30T21:29:21.744830Z"
+      "checkedAt": "2026-12-01T10:54:23.824187Z",
+      "obtainedAt": "2026-12-01T10:54:25.381834Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-11-30T21:29:20.076895Z"
+      "checkedAt": "2026-12-01T10:54:23.824563Z"
     }
   }
 }
