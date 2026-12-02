@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T10:54:32.535573Z",
+  "updatedAt": "2026-12-02T08:59:46.474749Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Cómo fueron los únicos encuentros cara a cara entre Orsted y Perugius?",
-      "url": "https://www.youtube.com/watch?v=aLk6K6ZuiSw",
-      "publishedAt": "2026-11-30T20:04:05+00:00",
+      "title": "¿Por qué Perugius decidió apoyar a Ariel después de que ella se atreviera a rechazar su ayuda?",
+      "url": "https://www.youtube.com/watch?v=YrGiszifc0E",
+      "publishedAt": "2026-12-01T23:04:50+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-01T10:54:23.823190Z",
-      "obtainedAt": "2026-12-01T10:54:24.259940Z"
+      "checkedAt": "2026-12-02T08:59:40.078179Z",
+      "obtainedAt": "2026-12-02T08:59:40.556216Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-01T10:54:23.823692Z"
+      "checkedAt": "2026-12-02T08:59:40.078487Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Cómo fueron los únicos encuentros cara a cara entre Orsted y Perugiu...",
-      "url": "https://www.tiktok.com/@noediusx/video/7714057772874190102",
-      "publishedAt": "2026-11-30T20:04:02Z",
+      "title": "¿Por qué Perugius decidió apoyar a Ariel después de que ella se atrev...",
+      "url": "https://www.tiktok.com/@noediusx/video/7714475832395238678",
+      "publishedAt": "2026-12-01T23:06:21Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-01T10:54:23.824187Z",
-      "obtainedAt": "2026-12-01T10:54:25.381834Z"
+      "checkedAt": "2026-12-02T08:59:40.078787Z",
+      "obtainedAt": "2026-12-02T08:59:41.285899Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-01T10:54:23.824563Z"
+      "checkedAt": "2026-12-02T08:59:40.079042Z"
     }
   }
 }
