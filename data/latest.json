@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T16:59:09.246485Z",
+  "updatedAt": "2026-12-04T23:55:13.461512Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
@@ -11,8 +11,8 @@
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-04T16:59:01.820915Z",
-      "obtainedAt": "2026-12-04T16:59:02.230462Z"
+      "checkedAt": "2026-12-04T23:55:05.064092Z",
+      "obtainedAt": "2026-12-04T23:55:05.628773Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-04T16:59:01.821231Z"
+      "checkedAt": "2026-12-04T23:55:05.064617Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Sabías que Eris estuvo a punto de caer en las manos de Darius? 😨 | M...",
-      "url": "https://www.tiktok.com/@noediusx/video/7715450547591023894",
-      "publishedAt": "2026-12-04T16:25:00Z",
+      "title": "El autor de Mushoku Tensei se despide de Rudeus después de 12 años 💔 ...",
+      "url": "https://www.tiktok.com/@noediusx/video/7715561331956616450",
+      "publishedAt": "2026-12-04T23:00:00Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-04T16:59:01.821576Z",
-      "obtainedAt": "2026-12-04T16:59:03.575084Z"
+      "checkedAt": "2026-12-04T23:55:05.064875Z",
+      "obtainedAt": "2026-12-04T23:55:07.049043Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-04T16:59:01.821886Z"
+      "checkedAt": "2026-12-04T23:55:05.067554Z"
     }
   }
 }
