@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T11:34:13.923486Z",
+  "updatedAt": "2026-12-04T07:55:02.961188Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Soldat le dijo a Eris en la cara lo que sufrió Rudeus cuando ella se fue | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=qc7E6P2s3iE",
-      "publishedAt": "2026-12-02T16:36:07+00:00",
+      "title": "La historia de Aisha Greyrat | Cronología completa de su vida en Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=ELrrLmTUczU",
+      "publishedAt": "2026-12-03T19:21:18+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-03T11:34:05.801399Z",
-      "obtainedAt": "2026-12-03T11:34:06.118347Z"
+      "checkedAt": "2026-12-04T07:54:57.459227Z",
+      "obtainedAt": "2026-12-04T07:54:57.973920Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-03T11:34:05.801946Z"
+      "checkedAt": "2026-12-04T07:54:57.459556Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "Soldat le dijo a Eris en la cara lo que sufrió Rudeus cuando ella se ...",
-      "url": "https://www.tiktok.com/@noediusx/video/7714746980341222678",
-      "publishedAt": "2026-12-02T16:38:33Z",
+      "title": "La historia de Aisha Greyrat | Cronología completa de su vida en Mush...",
+      "url": "https://www.tiktok.com/@noediusx/video/7715160465550232835",
+      "publishedAt": "2026-12-03T19:23:02Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-03T11:34:05.802184Z",
-      "obtainedAt": "2026-12-03T11:34:08.478650Z"
+      "checkedAt": "2026-12-04T07:54:57.459728Z",
+      "obtainedAt": "2026-12-04T07:54:59.039290Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-03T11:34:05.802837Z"
+      "checkedAt": "2026-12-04T07:54:57.459962Z"
     }
   }
 }
