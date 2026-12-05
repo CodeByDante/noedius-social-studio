@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T17:13:10.650273Z",
+  "updatedAt": "2026-12-05T23:15:45.522221Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Sabías que Eris estuvo a punto de caer en las manos de Darius? 😨 | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=gYNT-ZHPYIs",
-      "publishedAt": "2026-12-04T16:00:05+00:00",
+      "title": "Rudeus descubre lo que su madre Zenith pensaba de sus tres esposas | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=BPEENx3fv5o",
+      "publishedAt": "2026-12-05T17:50:24+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-05T17:13:04.403027Z",
-      "obtainedAt": "2026-12-05T17:13:04.881496Z"
+      "checkedAt": "2026-12-05T23:15:38.918521Z",
+      "obtainedAt": "2026-12-05T23:15:39.302549Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-05T17:13:04.403535Z"
+      "checkedAt": "2026-12-05T23:15:38.918865Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "El autor de Mushoku Tensei se despide de Rudeus después de 12 años 💔 ...",
-      "url": "https://www.tiktok.com/@noediusx/video/7715561331956616450",
-      "publishedAt": "2026-12-04T23:00:00Z",
+      "title": "Rudeus descubre lo que su madre Zenith pensaba de sus tres esposas | ...",
+      "url": "https://www.tiktok.com/@noediusx/video/7715879302826396950",
+      "publishedAt": "2026-12-05T17:52:29Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-05T17:13:04.403864Z",
-      "obtainedAt": "2026-12-05T17:13:08.356355Z"
+      "checkedAt": "2026-12-05T23:15:38.919061Z",
+      "obtainedAt": "2026-12-05T23:15:42.360555Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-05T17:13:04.404432Z"
+      "checkedAt": "2026-12-05T23:15:38.919526Z"
     }
   }
 }
