@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T21:52:01.076410Z",
+  "updatedAt": "2026-12-07T03:29:16.190709Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Qué descubrió Orsted al leer el diario de Rudeus? | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=Jevi_rGLVS4",
-      "publishedAt": "2026-12-06T14:55:06+00:00",
+      "title": "«No creo haberte odiado tanto» y otras 7 frases de Mushoku Tensei que te dejan pensando",
+      "url": "https://www.youtube.com/watch?v=PWzd3H7HM-U",
+      "publishedAt": "2026-12-07T03:00:19+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-06T21:51:52.695959Z",
-      "obtainedAt": "2026-12-06T21:51:53.156972Z"
+      "checkedAt": "2026-12-07T03:29:09.716911Z",
+      "obtainedAt": "2026-12-07T03:29:10.135590Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-06T21:51:52.696510Z"
+      "checkedAt": "2026-12-07T03:29:09.717384Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Qué descubrió Orsted al leer el diario de Rudeus? | Mushoku Tensei #...",
-      "url": "https://www.tiktok.com/@noediusx/video/7716203211727637782",
-      "publishedAt": "2026-12-06T14:49:26Z",
+      "title": "«No creo haberte odiado tanto» y otras 7 frases de Mushoku Tensei que...",
+      "url": "https://www.tiktok.com/@noediusx/video/7716383214796901654",
+      "publishedAt": "2026-12-07T02:28:30Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-06T21:51:52.696764Z",
-      "obtainedAt": "2026-12-06T21:51:54.494600Z"
+      "checkedAt": "2026-12-07T03:29:09.717574Z",
+      "obtainedAt": "2026-12-07T03:29:14.137922Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-06T21:51:52.697526Z"
+      "checkedAt": "2026-12-07T03:29:09.718244Z"
     }
   }
 }
