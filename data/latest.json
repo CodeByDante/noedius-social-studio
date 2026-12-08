@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:27:47.521007Z",
+  "updatedAt": "2026-12-08T16:41:29.758018Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Rudeus casi hizo llorar al Dios de la Muerte con una crítica a su comida",
-      "url": "https://www.youtube.com/watch?v=a64GTDxUF-A",
-      "publishedAt": "2026-12-07T16:11:39+00:00",
+      "title": "Mushoku Tensei: las líneas temporales de Orsted y Rudeus",
+      "url": "https://www.youtube.com/watch?v=UmJkGGTL45A",
+      "publishedAt": "2026-12-08T14:25:36+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-08T04:27:40.725590Z",
-      "obtainedAt": "2026-12-08T04:27:41.481792Z"
+      "checkedAt": "2026-12-08T16:41:22.099179Z",
+      "obtainedAt": "2026-12-08T16:41:22.425048Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-08T04:27:40.726039Z"
+      "checkedAt": "2026-12-08T16:41:22.099722Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "Rudeus casi hizo llorar al Dios de la Muerte con una crítica a su com...",
-      "url": "https://www.tiktok.com/@noediusx/video/7716597495677193494",
-      "publishedAt": "2026-12-07T16:19:29Z",
+      "title": "Cómo funcionan las líneas temporales de Mushoku Tensei | Los bucles d...",
+      "url": "https://www.tiktok.com/@noediusx/video/7716936578400046369",
+      "publishedAt": "2026-12-08T14:15:20Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-08T04:27:40.726197Z",
-      "obtainedAt": "2026-12-08T04:27:43.515642Z"
+      "checkedAt": "2026-12-08T16:41:22.100209Z",
+      "obtainedAt": "2026-12-08T16:41:23.758346Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-08T04:27:40.726716Z"
+      "checkedAt": "2026-12-08T16:41:22.100677Z"
     }
   }
 }
