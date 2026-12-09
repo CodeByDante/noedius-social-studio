@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T16:41:29.758018Z",
+  "updatedAt": "2026-12-09T02:36:48.465607Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Mushoku Tensei: las líneas temporales de Orsted y Rudeus",
-      "url": "https://www.youtube.com/watch?v=UmJkGGTL45A",
-      "publishedAt": "2026-12-08T14:25:36+00:00",
+      "title": "¿Quiénes fueron los Cinco Reyes Dragón de Mushoku Tensei?",
+      "url": "https://www.youtube.com/watch?v=KY8neb1b_ac",
+      "publishedAt": "2026-12-08T23:21:04+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-08T16:41:22.099179Z",
-      "obtainedAt": "2026-12-08T16:41:22.425048Z"
+      "checkedAt": "2026-12-09T02:36:39.475272Z",
+      "obtainedAt": "2026-12-09T02:36:39.909678Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-08T16:41:22.099722Z"
+      "checkedAt": "2026-12-09T02:36:39.475751Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "Cómo funcionan las líneas temporales de Mushoku Tensei | Los bucles d...",
-      "url": "https://www.tiktok.com/@noediusx/video/7716936578400046369",
-      "publishedAt": "2026-12-08T14:15:20Z",
+      "title": "¿Quiénes fueron los Cinco Reyes Dragón de Mushoku Tensei?#MushokuTens...",
+      "url": "https://www.tiktok.com/@noediusx/video/7717078593129483542",
+      "publishedAt": "2026-12-08T23:26:26Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-08T16:41:22.100209Z",
-      "obtainedAt": "2026-12-08T16:41:23.758346Z"
+      "checkedAt": "2026-12-09T02:36:39.476032Z",
+      "obtainedAt": "2026-12-09T02:36:41.437310Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-08T16:41:22.100677Z"
+      "checkedAt": "2026-12-09T02:36:39.476668Z"
     }
   }
 }
