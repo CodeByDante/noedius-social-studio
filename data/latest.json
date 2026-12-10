@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:39:21.739381Z",
+  "updatedAt": "2026-12-10T06:52:53.955051Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Quiénes fueron los Cinco Reyes Dragón de Mushoku Tensei?",
-      "url": "https://www.youtube.com/watch?v=KY8neb1b_ac",
-      "publishedAt": "2026-12-08T23:21:04+00:00",
+      "title": "¿Qué dijo Cliff cuando Rudeus mencionó a Eris? | 3 dudas de Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=_IBwC0ZEldM",
+      "publishedAt": "2026-12-09T17:23:34+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-09T16:39:13.226827Z",
-      "obtainedAt": "2026-12-09T16:39:13.553712Z"
+      "checkedAt": "2026-12-10T06:52:48.108265Z",
+      "obtainedAt": "2026-12-10T06:52:48.518513Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-09T16:39:13.227313Z"
+      "checkedAt": "2026-12-10T06:52:48.108611Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Quiénes fueron los Cinco Reyes Dragón de Mushoku Tensei?#MushokuTens...",
-      "url": "https://www.tiktok.com/@noediusx/video/7717078593129483542",
-      "publishedAt": "2026-12-08T23:26:26Z",
+      "title": "¿Qué dijo Cliff cuando Rudeus mencionó a Eris? | 3 dudas de Mushoku T...",
+      "url": "https://www.tiktok.com/@noediusx/video/7717356511210573078",
+      "publishedAt": "2026-12-09T17:24:50Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-09T16:39:13.227928Z",
-      "obtainedAt": "2026-12-09T16:39:16.642600Z"
+      "checkedAt": "2026-12-10T06:52:48.108838Z",
+      "obtainedAt": "2026-12-10T06:52:49.377322Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-09T16:39:13.229473Z"
+      "checkedAt": "2026-12-10T06:52:48.109243Z"
     }
   }
 }
