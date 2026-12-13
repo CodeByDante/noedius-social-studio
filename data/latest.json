@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:44:02.059170Z",
+  "updatedAt": "2026-12-13T00:06:36.892728Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "unavailable",
-      "title": "Así nació la \"Orsted Corporation\": El contrato secreto entre Rudeus y el Dios Dragón",
-      "url": "https://www.youtube.com/watch?v=x-YBntO2v44",
-      "publishedAt": "2026-12-10T20:28:56+00:00",
+      "status": "ok",
+      "title": "💔 Los últimos pensamientos de Paul antes de morir… | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=Nm1BIxqRdVU",
+      "publishedAt": "2026-12-12T18:25:14+00:00",
       "source": "YouTube RSS",
-      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
-      "stale": true,
-      "checkedAt": "2026-12-12T07:43:53.245953Z",
-      "obtainedAt": "2026-12-11T15:02:10.711414Z"
+      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
+      "stale": false,
+      "checkedAt": "2026-12-13T00:06:30.959876Z",
+      "obtainedAt": "2026-12-13T00:06:31.454180Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-12T07:43:53.246492Z"
+      "checkedAt": "2026-12-13T00:06:30.960224Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Por qué Geese se delató ante Rudeus? | Mushoku Tensei #MushokuTense...",
-      "url": "https://www.tiktok.com/@noediusx/video/7718128557175606550",
-      "publishedAt": "2026-12-11T19:20:45Z",
+      "title": "💔 Los últimos pensamientos de Paul antes de morir… | Mushoku Tensei #...",
+      "url": "https://www.tiktok.com/@noediusx/video/7718485821346647318",
+      "publishedAt": "2026-12-12T18:27:08Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-12T07:43:53.246767Z",
-      "obtainedAt": "2026-12-12T07:43:54.883570Z"
+      "checkedAt": "2026-12-13T00:06:30.960613Z",
+      "obtainedAt": "2026-12-13T00:06:32.813325Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-12T07:43:53.247078Z"
+      "checkedAt": "2026-12-13T00:06:30.962418Z"
     }
   }
 }
