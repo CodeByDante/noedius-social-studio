@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:04:37.167998Z",
+  "updatedAt": "2026-12-14T22:35:16.670531Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Por qué Orsted necesita ayuda si es tan poderoso?",
-      "url": "https://www.youtube.com/watch?v=aMcjRrPgpfY",
-      "publishedAt": "2026-12-13T17:31:56+00:00",
+      "title": "¿Sabías que Roxy quería dejar a Lara con sus padres hasta que creciera?",
+      "url": "https://www.youtube.com/watch?v=lGmhOJE3oV0",
+      "publishedAt": "2026-12-14T17:39:11+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-14T05:04:23.592542Z",
-      "obtainedAt": "2026-12-14T05:04:23.960961Z"
+      "checkedAt": "2026-12-14T22:35:08.124008Z",
+      "obtainedAt": "2026-12-14T22:35:08.683669Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-14T05:04:23.593003Z"
+      "checkedAt": "2026-12-14T22:35:08.124530Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Por qué Orsted necesita ayuda si es tan poderoso? #MushokuTensei #Or...",
-      "url": "https://www.tiktok.com/@noediusx/video/7718841842996956438",
-      "publishedAt": "2026-12-13T17:28:40Z",
+      "title": "¿Sabías que Roxy quería dejar a Lara con sus padres hasta que creciera?",
+      "url": "https://www.tiktok.com/@noediusx/video/7719215860333989123",
+      "publishedAt": "2026-12-14T17:40:05Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-14T05:04:23.593583Z",
-      "obtainedAt": "2026-12-14T05:04:25.533354Z"
+      "checkedAt": "2026-12-14T22:35:08.124781Z",
+      "obtainedAt": "2026-12-14T22:35:09.918418Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-14T05:04:23.596541Z"
+      "checkedAt": "2026-12-14T22:35:08.125531Z"
     }
   }
 }
