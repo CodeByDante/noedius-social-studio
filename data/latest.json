@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T13:26:35.901590Z",
+  "updatedAt": "2026-12-14T05:04:37.167998Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "💔 Los últimos pensamientos de Paul antes de morir… | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=Nm1BIxqRdVU",
-      "publishedAt": "2026-12-12T18:25:14+00:00",
+      "title": "¿Por qué Orsted necesita ayuda si es tan poderoso?",
+      "url": "https://www.youtube.com/watch?v=aMcjRrPgpfY",
+      "publishedAt": "2026-12-13T17:31:56+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-13T13:26:29.578096Z",
-      "obtainedAt": "2026-12-13T13:26:30.045517Z"
+      "checkedAt": "2026-12-14T05:04:23.592542Z",
+      "obtainedAt": "2026-12-14T05:04:23.960961Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-13T13:26:29.578743Z"
+      "checkedAt": "2026-12-14T05:04:23.593003Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "💔 Los últimos pensamientos de Paul antes de morir… | Mushoku Tensei #...",
-      "url": "https://www.tiktok.com/@noediusx/video/7718485821346647318",
-      "publishedAt": "2026-12-12T18:27:08Z",
+      "title": "¿Por qué Orsted necesita ayuda si es tan poderoso? #MushokuTensei #Or...",
+      "url": "https://www.tiktok.com/@noediusx/video/7718841842996956438",
+      "publishedAt": "2026-12-13T17:28:40Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-13T13:26:29.578986Z",
-      "obtainedAt": "2026-12-13T13:26:30.893139Z"
+      "checkedAt": "2026-12-14T05:04:23.593583Z",
+      "obtainedAt": "2026-12-14T05:04:25.533354Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-13T13:26:29.579734Z"
+      "checkedAt": "2026-12-14T05:04:23.596541Z"
     }
   }
 }
