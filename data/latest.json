@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:48:03.008244Z",
+  "updatedAt": "2026-12-16T08:03:31.837205Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Sabías que Roxy quería dejar a Lara con sus padres hasta que creciera?",
-      "url": "https://www.youtube.com/watch?v=lGmhOJE3oV0",
-      "publishedAt": "2026-12-14T17:39:11+00:00",
+      "title": "Rudeus le suplicó a Orsted por su familia | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=L9kFxW2WuLw",
+      "publishedAt": "2026-12-15T18:45:48+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-15T16:47:54.318222Z",
-      "obtainedAt": "2026-12-15T16:47:54.653054Z"
+      "checkedAt": "2026-12-16T08:03:26.440377Z",
+      "obtainedAt": "2026-12-16T08:03:26.833121Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-15T16:47:54.318694Z"
+      "checkedAt": "2026-12-16T08:03:26.440757Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Sabías que Roxy quería dejar a Lara con sus padres hasta que creciera?",
-      "url": "https://www.tiktok.com/@noediusx/video/7719215860333989123",
-      "publishedAt": "2026-12-14T17:40:05Z",
+      "title": "Rudeus le suplicó a Orsted por su familia | Mushoku Tensei #MushokuTe...",
+      "url": "https://www.tiktok.com/@noediusx/video/7719607256316431619",
+      "publishedAt": "2026-12-15T23:00:00Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-15T16:47:54.319008Z",
-      "obtainedAt": "2026-12-15T16:47:56.959053Z"
+      "checkedAt": "2026-12-16T08:03:26.441095Z",
+      "obtainedAt": "2026-12-16T08:03:28.929270Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-15T16:47:54.319900Z"
+      "checkedAt": "2026-12-16T08:03:26.441728Z"
     }
   }
 }
