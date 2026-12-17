@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:56:10.727244Z",
+  "updatedAt": "2026-12-17T00:56:34.740620Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Sabías con quién terminó o se casó cada miembro de la familia Greyrat principal en Mushoku Tensei?",
-      "url": "https://www.youtube.com/watch?v=8J_oFN_EF8I",
-      "publishedAt": "2026-12-16T17:19:31+00:00",
+      "title": "Rudeus le suplicó a Orsted por su familia | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=L9kFxW2WuLw",
+      "publishedAt": "2026-12-16T23:00:07+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-16T18:56:04.935473Z",
-      "obtainedAt": "2026-12-16T18:56:05.248380Z"
+      "checkedAt": "2026-12-17T00:56:28.040214Z",
+      "obtainedAt": "2026-12-17T00:56:28.400903Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-16T18:56:04.936088Z"
+      "checkedAt": "2026-12-17T00:56:28.040572Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-16T18:56:04.936404Z",
-      "obtainedAt": "2026-12-16T18:56:06.531390Z"
+      "checkedAt": "2026-12-17T00:56:28.040998Z",
+      "obtainedAt": "2026-12-17T00:56:29.805109Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-16T18:56:04.937164Z"
+      "checkedAt": "2026-12-17T00:56:28.041350Z"
     }
   }
 }
