@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:27:05.748335Z",
+  "updatedAt": "2026-12-17T19:44:27.651499Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Rudeus le suplicó a Orsted por su familia | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=L9kFxW2WuLw",
-      "publishedAt": "2026-12-16T23:00:07+00:00",
+      "title": "¿Qué pasó con Elinalise y Cliff en el futuro de Oldeus? | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=Oz6DhnkTSGw",
+      "publishedAt": "2026-12-17T17:30:29+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-17T14:26:58.017173Z",
-      "obtainedAt": "2026-12-17T14:26:58.442670Z"
+      "checkedAt": "2026-12-17T19:44:22.027104Z",
+      "obtainedAt": "2026-12-17T19:44:22.408032Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-17T14:26:58.017564Z"
+      "checkedAt": "2026-12-17T19:44:22.027487Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Sabías con quién terminó o se casó cada miembro de la familia Greyra...",
-      "url": "https://www.tiktok.com/@noediusx/video/7719955112189349142",
-      "publishedAt": "2026-12-16T17:28:46Z",
+      "title": "¿Qué pasó con Elinalise y Cliff en el futuro de Oldeus? | Mushoku Tensei",
+      "url": "https://www.tiktok.com/@noediusx/video/7720325709385698582",
+      "publishedAt": "2026-12-17T17:26:48Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-17T14:26:58.017954Z",
-      "obtainedAt": "2026-12-17T14:26:59.641295Z"
+      "checkedAt": "2026-12-17T19:44:22.027901Z",
+      "obtainedAt": "2026-12-17T19:44:23.803939Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-17T14:26:58.018321Z"
+      "checkedAt": "2026-12-17T19:44:22.028241Z"
     }
   }
 }
