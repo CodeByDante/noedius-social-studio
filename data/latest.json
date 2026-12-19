@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:14:03.977275Z",
+  "updatedAt": "2026-12-19T17:38:24.168776Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "3 curiosidades de Mushoku Tensei: la espada de Paul, el rango de Rudeus y el lío familiar de Sylphie",
-      "url": "https://www.youtube.com/watch?v=uYwX_33QNf4",
-      "publishedAt": "2026-12-18T17:46:17+00:00",
+      "title": "La traición de Geese y el inicio de la guerra contra Rudeus | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=xz9vgF8Pufo",
+      "publishedAt": "2026-12-19T17:19:38+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-19T13:13:57.150983Z",
-      "obtainedAt": "2026-12-19T13:13:57.655308Z"
+      "checkedAt": "2026-12-19T17:38:18.166698Z",
+      "obtainedAt": "2026-12-19T17:38:18.455525Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-19T13:13:57.151634Z"
+      "checkedAt": "2026-12-19T17:38:18.167023Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "3 curiosidades de Mushoku Tensei: la espada de Paul, el rango de Rude...",
-      "url": "https://www.tiktok.com/@noediusx/video/7720703002247499030",
-      "publishedAt": "2026-12-18T17:50:56Z",
+      "title": "La traición de Geese y el inicio de la guerra contra Rudeus | Mushoku...",
+      "url": "https://www.tiktok.com/@noediusx/video/7721066059771432214",
+      "publishedAt": "2026-12-19T17:19:46Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-19T13:13:57.153116Z",
-      "obtainedAt": "2026-12-19T13:13:58.864511Z"
+      "checkedAt": "2026-12-19T17:38:18.167160Z",
+      "obtainedAt": "2026-12-19T17:38:19.592718Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-19T13:13:57.153692Z"
+      "checkedAt": "2026-12-19T17:38:18.167414Z"
     }
   }
 }
