@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T06:20:59.890918Z",
+  "updatedAt": "2026-12-19T13:14:03.977275Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "unavailable",
+      "status": "ok",
       "title": "3 curiosidades de Mushoku Tensei: la espada de Paul, el rango de Rudeus y el lío familiar de Sylphie",
       "url": "https://www.youtube.com/watch?v=uYwX_33QNf4",
       "publishedAt": "2026-12-18T17:46:17+00:00",
       "source": "YouTube RSS",
-      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
-      "stale": true,
-      "checkedAt": "2026-12-19T06:20:53.014459Z",
-      "obtainedAt": "2026-12-19T01:16:23.335048Z"
+      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
+      "stale": false,
+      "checkedAt": "2026-12-19T13:13:57.150983Z",
+      "obtainedAt": "2026-12-19T13:13:57.655308Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-19T06:20:53.015135Z"
+      "checkedAt": "2026-12-19T13:13:57.151634Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-19T06:20:53.015311Z",
-      "obtainedAt": "2026-12-19T06:20:54.875028Z"
+      "checkedAt": "2026-12-19T13:13:57.153116Z",
+      "obtainedAt": "2026-12-19T13:13:58.864511Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-19T06:20:53.017031Z"
+      "checkedAt": "2026-12-19T13:13:57.153692Z"
     }
   }
 }
