@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:56:44.299863Z",
+  "updatedAt": "2026-12-20T10:49:08.235377Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "unavailable",
+      "status": "ok",
       "title": "La traición de Geese y el inicio de la guerra contra Rudeus | Mushoku Tensei",
       "url": "https://www.youtube.com/watch?v=xz9vgF8Pufo",
       "publishedAt": "2026-12-19T17:19:38+00:00",
       "source": "YouTube RSS",
-      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
-      "stale": true,
-      "checkedAt": "2026-12-20T04:56:35.401808Z",
-      "obtainedAt": "2026-12-19T23:53:47.679833Z"
+      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
+      "stale": false,
+      "checkedAt": "2026-12-20T10:49:02.939980Z",
+      "obtainedAt": "2026-12-20T10:49:03.330224Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-20T04:56:35.402234Z"
+      "checkedAt": "2026-12-20T10:49:02.940415Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-20T04:56:35.402670Z",
-      "obtainedAt": "2026-12-20T04:56:37.095684Z"
+      "checkedAt": "2026-12-20T10:49:02.940605Z",
+      "obtainedAt": "2026-12-20T10:49:04.601730Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-20T04:56:35.403171Z"
+      "checkedAt": "2026-12-20T10:49:02.940871Z"
     }
   }
 }
