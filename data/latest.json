@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T23:53:52.483981Z",
+  "updatedAt": "2026-12-20T04:56:44.299863Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "ok",
+      "status": "unavailable",
       "title": "La traición de Geese y el inicio de la guerra contra Rudeus | Mushoku Tensei",
       "url": "https://www.youtube.com/watch?v=xz9vgF8Pufo",
       "publishedAt": "2026-12-19T17:19:38+00:00",
       "source": "YouTube RSS",
-      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
-      "stale": false,
-      "checkedAt": "2026-12-19T23:53:47.348841Z",
+      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
+      "stale": true,
+      "checkedAt": "2026-12-20T04:56:35.401808Z",
       "obtainedAt": "2026-12-19T23:53:47.679833Z"
     },
     "facebook": {
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-19T23:53:47.349133Z"
+      "checkedAt": "2026-12-20T04:56:35.402234Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-19T23:53:47.349496Z",
-      "obtainedAt": "2026-12-19T23:53:48.639106Z"
+      "checkedAt": "2026-12-20T04:56:35.402670Z",
+      "obtainedAt": "2026-12-20T04:56:37.095684Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-19T23:53:47.349930Z"
+      "checkedAt": "2026-12-20T04:56:35.403171Z"
     }
   }
 }
