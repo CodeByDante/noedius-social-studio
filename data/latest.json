@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T20:03:22.337744Z",
+  "updatedAt": "2026-12-20T23:32:39.111132Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "La traición de Geese y el inicio de la guerra contra Rudeus | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=xz9vgF8Pufo",
-      "publishedAt": "2026-12-19T17:19:38+00:00",
+      "title": "Orsted murió por comerse un pez globo 💀 | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=Eq637A2ErS8",
+      "publishedAt": "2026-12-20T21:50:59+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-20T20:03:13.884411Z",
-      "obtainedAt": "2026-12-20T20:03:14.276615Z"
+      "checkedAt": "2026-12-20T23:32:30.845671Z",
+      "obtainedAt": "2026-12-20T23:32:31.944007Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-20T20:03:13.884917Z"
+      "checkedAt": "2026-12-20T23:32:30.846130Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "La traición de Geese y el inicio de la guerra contra Rudeus | Mushoku...",
-      "url": "https://www.tiktok.com/@noediusx/video/7721066059771432214",
-      "publishedAt": "2026-12-19T17:19:46Z",
+      "title": "Orsted murió por comerse un pez globo 💀 | Mushoku Tensei",
+      "url": "https://www.tiktok.com/@noediusx/video/7721507410724031746",
+      "publishedAt": "2026-12-20T21:52:25Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-20T20:03:13.885525Z",
-      "obtainedAt": "2026-12-20T20:03:15.699759Z"
+      "checkedAt": "2026-12-20T23:32:30.846660Z",
+      "obtainedAt": "2026-12-20T23:32:33.103093Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-20T20:03:13.886187Z"
+      "checkedAt": "2026-12-20T23:32:30.847103Z"
     }
   }
 }
