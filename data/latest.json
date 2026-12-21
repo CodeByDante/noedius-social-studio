@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:13:20.957119Z",
+  "updatedAt": "2026-12-21T22:38:08.002159Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Orsted murió por comerse un pez globo 💀 | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=Eq637A2ErS8",
-      "publishedAt": "2026-12-20T21:50:59+00:00",
+      "title": "Hasta nunca, Hitogami»: La última despedida de",
+      "url": "https://www.youtube.com/watch?v=cKGiwFpy0tA",
+      "publishedAt": "2026-12-21T16:05:37+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-21T15:13:12.428533Z",
-      "obtainedAt": "2026-12-21T15:13:12.902430Z"
+      "checkedAt": "2026-12-21T22:38:01.801020Z",
+      "obtainedAt": "2026-12-21T22:38:02.141179Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-21T15:13:12.428996Z"
+      "checkedAt": "2026-12-21T22:38:01.801378Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "Orsted murió por comerse un pez globo 💀 | Mushoku Tensei",
-      "url": "https://www.tiktok.com/@noediusx/video/7721507410724031746",
-      "publishedAt": "2026-12-20T21:52:25Z",
+      "title": "Rudeus_y_Hitogami_Subtitulado (1)",
+      "url": "https://www.tiktok.com/@noediusx/video/7721789137849797910",
+      "publishedAt": "2026-12-21T16:05:40Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-21T15:13:12.429255Z",
-      "obtainedAt": "2026-12-21T15:13:15.149089Z"
+      "checkedAt": "2026-12-21T22:38:01.801547Z",
+      "obtainedAt": "2026-12-21T22:38:03.715407Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-21T15:13:12.430739Z"
+      "checkedAt": "2026-12-21T22:38:01.802083Z"
     }
   }
 }
