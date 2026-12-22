@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T22:38:08.002159Z",
+  "updatedAt": "2026-12-22T03:55:42.726374Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "ok",
+      "status": "unavailable",
       "title": "Hasta nunca, Hitogami»: La última despedida de",
       "url": "https://www.youtube.com/watch?v=cKGiwFpy0tA",
       "publishedAt": "2026-12-21T16:05:37+00:00",
       "source": "YouTube RSS",
-      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
-      "stale": false,
-      "checkedAt": "2026-12-21T22:38:01.801020Z",
+      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
+      "stale": true,
+      "checkedAt": "2026-12-22T03:55:33.299048Z",
       "obtainedAt": "2026-12-21T22:38:02.141179Z"
     },
     "facebook": {
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-21T22:38:01.801378Z"
+      "checkedAt": "2026-12-22T03:55:33.299633Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-21T22:38:01.801547Z",
-      "obtainedAt": "2026-12-21T22:38:03.715407Z"
+      "checkedAt": "2026-12-22T03:55:33.300258Z",
+      "obtainedAt": "2026-12-22T03:55:35.269589Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-21T22:38:01.802083Z"
+      "checkedAt": "2026-12-22T03:55:33.300680Z"
     }
   }
 }
