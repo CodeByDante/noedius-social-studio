@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T00:28:40.210189Z",
+  "updatedAt": "2026-12-23T07:13:33.069525Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "ok",
+      "status": "unavailable",
       "title": "Ariel se orinó del miedo al conocer a Orsted | Mushoku Tensei",
       "url": "https://www.youtube.com/watch?v=aC1SjqPQCDw",
       "publishedAt": "2026-12-22T17:19:30+00:00",
       "source": "YouTube RSS",
-      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
-      "stale": false,
-      "checkedAt": "2026-12-23T00:28:33.386145Z",
+      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
+      "stale": true,
+      "checkedAt": "2026-12-23T07:13:23.964546Z",
       "obtainedAt": "2026-12-23T00:28:33.625118Z"
     },
     "facebook": {
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-23T00:28:33.386656Z"
+      "checkedAt": "2026-12-23T07:13:23.965012Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-23T00:28:33.387113Z",
-      "obtainedAt": "2026-12-23T00:28:34.884723Z"
+      "checkedAt": "2026-12-23T07:13:23.965266Z",
+      "obtainedAt": "2026-12-23T07:13:25.976214Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-23T00:28:33.389345Z"
+      "checkedAt": "2026-12-23T07:13:23.966165Z"
     }
   }
 }
