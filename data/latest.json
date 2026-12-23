@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:53:46.164135Z",
+  "updatedAt": "2026-12-23T20:40:37.493679Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Ariel se orinó del miedo al conocer a Orsted | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=aC1SjqPQCDw",
-      "publishedAt": "2026-12-22T17:19:30+00:00",
+      "title": "Hablemos de cómo reaccionaron Roxy y Sylphie al conocer a Orsted.",
+      "url": "https://www.youtube.com/watch?v=K_zWXS6IsCY",
+      "publishedAt": "2026-12-23T18:53:32+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-23T14:53:37.621951Z",
-      "obtainedAt": "2026-12-23T14:53:38.035769Z"
+      "checkedAt": "2026-12-23T20:40:29.322934Z",
+      "obtainedAt": "2026-12-23T20:40:29.725563Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-23T14:53:37.622480Z"
+      "checkedAt": "2026-12-23T20:40:29.323288Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "Ariel se orinó del miedo al conocer a Orsted | Mushoku Tensei #Mushok...",
-      "url": "https://www.tiktok.com/@noediusx/video/7722179273158675715",
-      "publishedAt": "2026-12-22T17:19:38Z",
+      "title": "Hablemos de cómo reaccionaron Roxy y Sylphie al conocer a Orsted.",
+      "url": "https://www.tiktok.com/@noediusx/video/7722573296994176278",
+      "publishedAt": "2026-12-23T18:48:38Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-23T14:53:37.623157Z",
-      "obtainedAt": "2026-12-23T14:53:39.584591Z"
+      "checkedAt": "2026-12-23T20:40:29.323634Z",
+      "obtainedAt": "2026-12-23T20:40:30.904196Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-23T14:53:37.623640Z"
+      "checkedAt": "2026-12-23T20:40:29.324242Z"
     }
   }
 }
