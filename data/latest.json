@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T20:40:37.493679Z",
+  "updatedAt": "2026-12-24T01:28:08.909746Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Hablemos de cómo reaccionaron Roxy y Sylphie al conocer a Orsted.",
-      "url": "https://www.youtube.com/watch?v=K_zWXS6IsCY",
-      "publishedAt": "2026-12-23T18:53:32+00:00",
+      "title": "Así reaccionaron Roxy y Sylphie al conocer a Orsted | Parte 2",
+      "url": "https://www.youtube.com/watch?v=7eiMGLb7xIw",
+      "publishedAt": "2026-12-23T23:15:11+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-23T20:40:29.322934Z",
-      "obtainedAt": "2026-12-23T20:40:29.725563Z"
+      "checkedAt": "2026-12-24T01:28:02.451997Z",
+      "obtainedAt": "2026-12-24T01:28:02.834205Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-23T20:40:29.323288Z"
+      "checkedAt": "2026-12-24T01:28:02.452308Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-23T20:40:29.323634Z",
-      "obtainedAt": "2026-12-23T20:40:30.904196Z"
+      "checkedAt": "2026-12-24T01:28:02.452533Z",
+      "obtainedAt": "2026-12-24T01:28:03.940423Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-23T20:40:29.324242Z"
+      "checkedAt": "2026-12-24T01:28:02.452705Z"
     }
   }
 }
