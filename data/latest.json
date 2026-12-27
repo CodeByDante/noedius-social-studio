@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T00:44:44.010222Z",
+  "updatedAt": "2026-12-27T07:11:37.688194Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "ok",
+      "status": "unavailable",
       "title": "¿Qué tan ROTO está Orsted en realidad? | Mushoku Tensei",
       "url": "https://www.youtube.com/watch?v=yx6ZGe0Chw8",
       "publishedAt": "2026-12-26T18:30:42+00:00",
       "source": "YouTube RSS",
-      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
-      "stale": false,
-      "checkedAt": "2026-12-27T00:44:34.384710Z",
+      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
+      "stale": true,
+      "checkedAt": "2026-12-27T07:11:31.637366Z",
       "obtainedAt": "2026-12-27T00:44:34.823275Z"
     },
     "facebook": {
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-27T00:44:34.385135Z"
+      "checkedAt": "2026-12-27T07:11:31.637748Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-27T00:44:34.385423Z",
-      "obtainedAt": "2026-12-27T00:44:36.987493Z"
+      "checkedAt": "2026-12-27T07:11:31.638129Z",
+      "obtainedAt": "2026-12-27T07:11:33.314100Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-27T00:44:34.386171Z"
+      "checkedAt": "2026-12-27T07:11:31.638399Z"
     }
   }
 }
