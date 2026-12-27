@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:32:49.939721Z",
+  "updatedAt": "2026-12-27T19:44:41.892725Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Qué tan ROTO está Orsted en realidad? | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=yx6ZGe0Chw8",
-      "publishedAt": "2026-12-26T18:30:42+00:00",
+      "title": "La ÚLTIMA vez que Rudeus y Sara se vuelven a ver | Mushoku Tensei Special Book",
+      "url": "https://www.youtube.com/watch?v=SUM1VNp61Hc",
+      "publishedAt": "2026-12-27T16:00:29+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-27T14:32:42.043821Z",
-      "obtainedAt": "2026-12-27T14:32:42.439273Z"
+      "checkedAt": "2026-12-27T19:44:32.130097Z",
+      "obtainedAt": "2026-12-27T19:44:32.513397Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-27T14:32:42.044195Z"
+      "checkedAt": "2026-12-27T19:44:32.130611Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Qué tan ROTO está Orsted en realidad? | Mushoku Tensei #MushokuTense...",
-      "url": "https://www.tiktok.com/@noediusx/video/7723681586587241750",
-      "publishedAt": "2026-12-26T18:29:31Z",
+      "title": "¡Sara se CASÓ! Así fue su último encuentro con Rudeus 😱 #MushokuTense...",
+      "url": "https://www.tiktok.com/@noediusx/video/7723987753272102166",
+      "publishedAt": "2026-12-27T16:00:00Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-27T14:32:42.044467Z",
-      "obtainedAt": "2026-12-27T14:32:43.534667Z"
+      "checkedAt": "2026-12-27T19:44:32.131051Z",
+      "obtainedAt": "2026-12-27T19:44:34.353955Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-27T14:32:42.044997Z"
+      "checkedAt": "2026-12-27T19:44:32.131564Z"
     }
   }
 }
