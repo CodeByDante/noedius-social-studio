@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T07:11:37.688194Z",
+  "updatedAt": "2026-12-27T14:32:49.939721Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "unavailable",
+      "status": "ok",
       "title": "¿Qué tan ROTO está Orsted en realidad? | Mushoku Tensei",
       "url": "https://www.youtube.com/watch?v=yx6ZGe0Chw8",
       "publishedAt": "2026-12-26T18:30:42+00:00",
       "source": "YouTube RSS",
-      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
-      "stale": true,
-      "checkedAt": "2026-12-27T07:11:31.637366Z",
-      "obtainedAt": "2026-12-27T00:44:34.823275Z"
+      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
+      "stale": false,
+      "checkedAt": "2026-12-27T14:32:42.043821Z",
+      "obtainedAt": "2026-12-27T14:32:42.439273Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-27T07:11:31.637748Z"
+      "checkedAt": "2026-12-27T14:32:42.044195Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-27T07:11:31.638129Z",
-      "obtainedAt": "2026-12-27T07:11:33.314100Z"
+      "checkedAt": "2026-12-27T14:32:42.044467Z",
+      "obtainedAt": "2026-12-27T14:32:43.534667Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-27T07:11:31.638399Z"
+      "checkedAt": "2026-12-27T14:32:42.044997Z"
     }
   }
 }
