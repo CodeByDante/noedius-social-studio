@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T06:24:39.771649Z",
+  "updatedAt": "2026-12-28T17:45:45.882393Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "unavailable",
-      "title": "La ÚLTIMA vez que Rudeus y Sara se vuelven a ver | Mushoku Tensei Special Book",
-      "url": "https://www.youtube.com/watch?v=SUM1VNp61Hc",
-      "publishedAt": "2026-12-27T16:00:29+00:00",
+      "status": "ok",
+      "title": "¿Qué pasó con Linia y Pursena luego de salir de la universidad? #mushoku #tensei",
+      "url": "https://www.youtube.com/watch?v=iQIOh01xdXo",
+      "publishedAt": "2026-12-28T17:31:34+00:00",
       "source": "YouTube RSS",
-      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
-      "stale": true,
-      "checkedAt": "2026-12-28T06:24:30.576497Z",
-      "obtainedAt": "2026-12-27T23:50:11.692652Z"
+      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
+      "stale": false,
+      "checkedAt": "2026-12-28T17:45:36.730773Z",
+      "obtainedAt": "2026-12-28T17:45:37.371073Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-28T06:24:30.576956Z"
+      "checkedAt": "2026-12-28T17:45:36.731336Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-28T06:24:30.577215Z",
-      "obtainedAt": "2026-12-28T06:24:32.438695Z"
+      "checkedAt": "2026-12-28T17:45:36.731781Z",
+      "obtainedAt": "2026-12-28T17:45:38.701303Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-28T06:24:30.577446Z"
+      "checkedAt": "2026-12-28T17:45:36.732242Z"
     }
   }
 }
