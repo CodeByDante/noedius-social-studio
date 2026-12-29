@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T17:45:45.882393Z",
+  "updatedAt": "2026-12-29T01:51:57.427229Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Qué pasó con Linia y Pursena luego de salir de la universidad? #mushoku #tensei",
-      "url": "https://www.youtube.com/watch?v=iQIOh01xdXo",
-      "publishedAt": "2026-12-28T17:31:34+00:00",
+      "title": "¿Qué hizo Ariel cuando Doga quiso renunciar para casarse con Isolte?",
+      "url": "https://www.youtube.com/watch?v=-dazWHFUY8g",
+      "publishedAt": "2026-12-29T01:50:51+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-28T17:45:36.730773Z",
-      "obtainedAt": "2026-12-28T17:45:37.371073Z"
+      "checkedAt": "2026-12-29T01:51:48.516074Z",
+      "obtainedAt": "2026-12-29T01:51:48.854540Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-28T17:45:36.731336Z"
+      "checkedAt": "2026-12-29T01:51:48.516575Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "¿Qué pasó con los dos hermanos de Eris? | Mushoku Tensei Para la port...",
-      "url": "https://www.tiktok.com/@noediusx/video/7724158458131451158",
-      "publishedAt": "2026-12-28T01:20:25Z",
+      "title": "¿Qué hizo Ariel cuando Doga quiso renunciar para casarse con Isolte? ...",
+      "url": "https://www.tiktok.com/@noediusx/video/7724536613178494230",
+      "publishedAt": "2026-12-29T01:47:41Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-28T17:45:36.731781Z",
-      "obtainedAt": "2026-12-28T17:45:38.701303Z"
+      "checkedAt": "2026-12-29T01:51:48.516800Z",
+      "obtainedAt": "2026-12-29T01:51:50.555061Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-28T17:45:36.732242Z"
+      "checkedAt": "2026-12-29T01:51:48.517752Z"
     }
   }
 }
