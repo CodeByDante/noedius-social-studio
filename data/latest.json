@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:40:24.242649Z",
+  "updatedAt": "2026-12-31T10:50:21.003659Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "unavailable",
-      "title": "¿Kishirika es la mujer más poderosa de Mushoku Tensei?",
-      "url": "https://www.youtube.com/watch?v=TO4vExJj-RI",
-      "publishedAt": "2026-12-30T01:00:37+00:00",
+      "status": "ok",
+      "title": "Roxy y Elinalise dieron a luz casi al mismo tiempo | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=ZHGIkKfLRzo",
+      "publishedAt": "2026-12-31T00:39:07+00:00",
       "source": "YouTube RSS",
-      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
-      "stale": true,
-      "checkedAt": "2026-12-31T02:40:16.926528Z",
-      "obtainedAt": "2026-12-30T21:20:58.302441Z"
+      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
+      "stale": false,
+      "checkedAt": "2026-12-31T10:50:14.902835Z",
+      "obtainedAt": "2026-12-31T10:50:15.402458Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-31T02:40:16.926997Z"
+      "checkedAt": "2026-12-31T10:50:14.903159Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-31T02:40:16.927428Z",
-      "obtainedAt": "2026-12-31T02:40:19.636367Z"
+      "checkedAt": "2026-12-31T10:50:14.903579Z",
+      "obtainedAt": "2026-12-31T10:50:16.175501Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-31T02:40:16.927818Z"
+      "checkedAt": "2026-12-31T10:50:14.903846Z"
     }
   }
 }
