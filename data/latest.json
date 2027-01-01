@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T18:43:12.328820Z",
+  "updatedAt": "2027-01-01T00:32:12.147751Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "Roxy y Elinalise dieron a luz casi al mismo tiempo | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=ZHGIkKfLRzo",
-      "publishedAt": "2026-12-31T00:39:07+00:00",
+      "title": "¿Elinalise le fue infiel a Cliff? | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=o5LABmR4J6U",
+      "publishedAt": "2026-12-31T18:45:18+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-31T18:43:04.776522Z",
-      "obtainedAt": "2026-12-31T18:43:05.092739Z"
+      "checkedAt": "2027-01-01T00:32:03.866311Z",
+      "obtainedAt": "2027-01-01T00:32:04.268402Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,19 +23,19 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-31T18:43:04.776929Z"
+      "checkedAt": "2027-01-01T00:32:03.866814Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
       "status": "ok",
-      "title": "Roxy y Elinalise dieron a luz casi al mismo tiempo | Mushoku Tensei #...",
-      "url": "https://www.tiktok.com/@noediusx/video/7725261375613799702",
-      "publishedAt": "2026-12-31T00:40:02Z",
+      "title": "¿Elinalise le fue infiel a Cliff? | Mushoku Tensei #MushokuTensei #El...",
+      "url": "https://www.tiktok.com/@noediusx/video/7725541862752242966",
+      "publishedAt": "2026-12-31T18:48:17Z",
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2026-12-31T18:43:04.777345Z",
-      "obtainedAt": "2026-12-31T18:43:08.828355Z"
+      "checkedAt": "2027-01-01T00:32:03.867385Z",
+      "obtainedAt": "2027-01-01T00:32:05.769453Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2026-12-31T18:43:04.777681Z"
+      "checkedAt": "2027-01-01T00:32:03.871856Z"
     }
   }
 }
