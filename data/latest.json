@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T00:32:12.147751Z",
+  "updatedAt": "2027-01-01T08:15:42.674714Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
       "status": "ok",
-      "title": "¿Elinalise le fue infiel a Cliff? | Mushoku Tensei",
-      "url": "https://www.youtube.com/watch?v=o5LABmR4J6U",
-      "publishedAt": "2026-12-31T18:45:18+00:00",
+      "title": "¿Por qué Cliff aceptó que Elinalise estuviera con otro hombre? | Mushoku Tensei",
+      "url": "https://www.youtube.com/watch?v=aRCoShnkH_4",
+      "publishedAt": "2027-01-01T01:00:08+00:00",
       "source": "YouTube RSS",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2027-01-01T00:32:03.866311Z",
-      "obtainedAt": "2027-01-01T00:32:04.268402Z"
+      "checkedAt": "2027-01-01T08:15:33.270693Z",
+      "obtainedAt": "2027-01-01T08:15:33.722249Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2027-01-01T00:32:03.866814Z"
+      "checkedAt": "2027-01-01T08:15:33.271216Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2027-01-01T00:32:03.867385Z",
-      "obtainedAt": "2027-01-01T00:32:05.769453Z"
+      "checkedAt": "2027-01-01T08:15:33.271459Z",
+      "obtainedAt": "2027-01-01T08:15:34.930288Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2027-01-01T00:32:03.871856Z"
+      "checkedAt": "2027-01-01T08:15:33.272123Z"
     }
   }
 }
