@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T03:28:05.612978Z",
+  "updatedAt": "2027-01-02T11:27:58.427029Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "unavailable",
+      "status": "ok",
       "title": "After Rudeus's death, his son Ars narrates Redundancy.",
       "url": "https://www.youtube.com/watch?v=uz4Y7NHNbMg",
       "publishedAt": "2027-01-01T14:14:14+00:00",
       "source": "YouTube RSS",
-      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
-      "stale": true,
-      "checkedAt": "2027-01-02T03:27:57.747602Z",
-      "obtainedAt": "2027-01-01T22:44:34.349442Z"
+      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
+      "stale": false,
+      "checkedAt": "2027-01-02T11:27:52.050558Z",
+      "obtainedAt": "2027-01-02T11:27:52.401105Z"
     },
     "facebook": {
       "profileUrl": "https://www.facebook.com/Noedius/reels/",
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2027-01-02T03:27:57.747911Z"
+      "checkedAt": "2027-01-02T11:27:52.050899Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2027-01-02T03:27:57.748041Z",
-      "obtainedAt": "2027-01-02T03:27:59.781911Z"
+      "checkedAt": "2027-01-02T11:27:52.051158Z",
+      "obtainedAt": "2027-01-02T11:27:53.672833Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2027-01-02T03:27:57.748721Z"
+      "checkedAt": "2027-01-02T11:27:52.052177Z"
     }
   }
 }
