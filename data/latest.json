@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T22:44:42.911134Z",
+  "updatedAt": "2027-01-02T03:28:05.612978Z",
   "platforms": {
     "youtube": {
       "profileUrl": "https://www.youtube.com/@Noedius",
-      "status": "ok",
+      "status": "unavailable",
       "title": "After Rudeus's death, his son Ars narrates Redundancy.",
       "url": "https://www.youtube.com/watch?v=uz4Y7NHNbMg",
       "publishedAt": "2027-01-01T14:14:14+00:00",
       "source": "YouTube RSS",
-      "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
-      "stale": false,
-      "checkedAt": "2027-01-01T22:44:34.037992Z",
+      "message": "No se pudo actualizar. Se conserva la última publicación encontrada; revisa o pega el enlace actual.",
+      "stale": true,
+      "checkedAt": "2027-01-02T03:27:57.747602Z",
       "obtainedAt": "2027-01-01T22:44:34.349442Z"
     },
     "facebook": {
@@ -23,7 +23,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2027-01-01T22:44:34.038540Z"
+      "checkedAt": "2027-01-02T03:27:57.747911Z"
     },
     "tiktok": {
       "profileUrl": "https://www.tiktok.com/@noediusx",
@@ -34,8 +34,8 @@
       "source": "Metadatos públicos · yt-dlp",
       "message": "Última publicación pública encontrada. Comprueba que corresponde a la pieza que vas a compartir.",
       "stale": false,
-      "checkedAt": "2027-01-01T22:44:34.038779Z",
-      "obtainedAt": "2027-01-01T22:44:35.516534Z"
+      "checkedAt": "2027-01-02T03:27:57.748041Z",
+      "obtainedAt": "2027-01-02T03:27:59.781911Z"
     },
     "instagram": {
       "profileUrl": "https://www.instagram.com/noedius/",
@@ -46,7 +46,7 @@
       "source": "",
       "message": "La plataforma no permitió verificar la publicación más reciente sin iniciar sesión. Pega el enlace del video para completar el texto.",
       "stale": false,
-      "checkedAt": "2027-01-01T22:44:34.039516Z"
+      "checkedAt": "2027-01-02T03:27:57.748721Z"
     }
   }
 }
